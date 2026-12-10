@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - FoodCart™ Stores</title>
+  <script type="module" crossorigin src="./assets/js/foodcart_hd-CEc9uo5H.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/css/foodcart_hd-Cq37Pfyg.css">
+</head>
+
+<body>
+
+  <div id="header-placeholder" class="sticky-top"></div>
+
+  <main class="main">
+
+    <header class="page-header">
+
+      <div class="page-header-inner container">
+        
+        <div class="eyebrow-pill">
+          <span class="dot"></span>
+          Care & Support Desk
+        </div>
+
+        <h1>
+          Contact Greencart Stores
+        </h1>
+
+        <p>
+          Have a question about a household order, bulk staple pricing, or 
+          distribution logistics? Connect directly with the right team.
+        </p>
+
+      </div>
+
+    </header>
+
+    <section class="page-content">
+
+      <div class="page-content-inner container">
+
+        <div class="common-layout">
+          
+          <div class="asymmetric-grid">
+
+            <!-- Left Column: Direct Inquiry Form Card -->
+            <div class="form-card card">
+
+              <form id="contactForm" class="contact-form" onsubmit="handleContactSubmit(event)">
+
+                <div class="form-section-title">
+                  <span>Send Us a Message — Inquiry Routing</span>
+                </div>
+
+                <div class="pill-selector-group" id="routingPills" role="radiogroup" aria-label="Select inquiry department">
+                  <button type="button" class="choice-pill selected" data-route="support" onclick="selectInquiryRoute(this)">
+                    Customer Support
+                  </button>
+                  <button type="button" class="choice-pill" data-route="trade" onclick="selectInquiryRoute(this)">
+                    Trade &amp; Wholesale
+                  </button>
+                  <button type="button" class="choice-pill" data-route="partner" onclick="selectInquiryRoute(this)">
+                    B2B Distribution Partner
+                  </button>
+                </div>
+
+                <!-- Live SLA / Response-Time Badge -->
+                <div class="sla-banner" id="slaBanner" aria-live="polite">
+                  <span class="sla-status">
+                    <span class="sla-pulse"></span>
+                    <span id="slaRouteLabel">Routing to: Customer Care Desk</span>
+                  </span>
+                  <span id="slaTimeText">Typical response: Under 4 business hours</span>
+                </div>
+
+                <div class="form-grid-2">
+
+                  <div class="field-group">
+                    <label class="field-label" for="contactName">
+                      Full Name <span class="field-required">*</span>
+                    </label>
+                    <input class="form-input" id="contactName" type="text" required placeholder="e.g., Chioma Nwosu" />
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="contactEmail">
+                      Email Address <span class="field-required">*</span>
+                    </label>
+                    <input class="form-input" id="contactEmail" type="email" required placeholder="chioma@example.com" />
+                  </div>
+
+                </div>
+
+                <div class="form-grid-2">
+
+                  <div class="field-group">
+                    <label class="field-label" for="contactPhone">
+                      Phone / WhatsApp Number <span class="field-required">*</span>
+                    </label>
+                    <input class="form-input" id="contactPhone" type="tel" required placeholder="+234 800 000 0000" />
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="contactOrg">
+                      Organization / Store <span class="field-optional">(Optional)</span>
+                    </label>
+                    <input class="form-input" id="contactOrg" type="text" placeholder="Company, Kitchen, or Retail Outlet" />
+                  </div>
+
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="contactSubject">
+                    Subject <span class="field-required">*</span>
+                  </label>
+                  <input class="form-input" id="contactSubject" type="text" required placeholder="How can we help with your household order or delivery?" />
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="contactMessage">
+                    Message <span class="field-required">*</span>
+                  </label>
+                  <textarea class="form-input" id="contactMessage" required placeholder="Include your order reference, delivery location, or specific question..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-md btn-submit">
+                  <span>Send Message</span>
+                  <span class="fa-solid fa-paper-plane"></span>
+                </button>
+
+              </form>
+
+              <!-- Instant Confirmation Feedback -->
+              <div class="confirmation-box" id="contactConfirmation" role="status" aria-live="polite">
+
+                <div class="confirmation-icon">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </div>
+
+                <h3>Message Dispatched</h3>
+
+                <p id="contactConfirmText">
+                  We've routed your inquiry to the right Greencart team. Expect a direct response shortly.
+                </p>
+                
+                <button type="button" class="btn-secondary-sm" onclick="resetContactForm()">
+                  Send Another Message
+                </button>
+
+              </div>
+
+            </div>
+
+            <!-- Right Column: Stacked Cards -->
+            <div class="column-stack">
+
+              <!-- Card 1: Departmental Channels -->
+              <div class="benefit-card card">
+
+                <div class="strat-header">
+                  <div class="icon" aria-hidden="true">
+                    <span class="fa-solid fa-phone"></span>
+                  </div>
+                  <h3 class="title">Departmental Channels</h3>
+                </div>
+
+                <div class="channel-list">
+
+                  <div class="channel-row">
+                    
+                    <div class="icon-badge step-num" aria-hidden="true">
+                      <span class="fa-solid fa-headphones"></span>
+                    </div>
+
+                    <div>
+                      <h4>Customer Care &amp; Orders</h4>
+                      <a href="mailto:support@greencartstores.ng" class="channel-link">support@greencartstores.ng</a>
+                      <p class="channel-meta">+234 (0) 800-GREENCART • Household orders &amp; delivery tracking</p>
+                    </div>
+
+                  </div>
+
+                  <div class="channel-row">
+
+                    <div class="icon-badge step-num" aria-hidden="true">
+                      <span class="fa-solid fa-briefcase"></span>
+                    </div>
+
+                    <div>
+                      <h4>Commercial &amp; Wholesale Desk</h4>
+                      <a href="mailto:trade@greencartstores.ng" class="channel-link">trade@greencartstores.ng</a>
+                      <p class="channel-meta">Bulk quotes, hospitality supply &amp; distributor onboarding</p>
+                    </div>
+
+                  </div>
+
+                  <div class="channel-row">
+
+                    <div class="icon-badge step-num" aria-hidden="true">
+                      <span class="fa-solid fa-map-marker-alt"></span>
+                    </div>
+
+                    <div>
+                      <h4>Headquarters &amp; Distribution Hub</h4>
+                      <p class="channel-meta">74, Ire-Akari Estate Road, Isolo, Lagos, Nigeria</p>
+                      <p class="channel-meta">Mon–Sat, 8:00 AM – 6:00 PM WAT</p>
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- Card 2: Quick Self-Service & Bulk Onboarding -->
+              <div class="benefit-card card">
+
+                <div class="strat-header">
+
+                  <div class="icon" aria-hidden="true">
+
+                    <span class="fa-solid fa-box-open"></span>
+
+                  </div>
+
+                  <h3 class=-title">Ready to Open a Trade Account?</h3>
+
+                </div>
+
+                <p class="narrative-copy">
+                  Ordering 50+ bags monthly for your business or institution? 
+                  Apply directly through our Partner Onboarding portal to 
+                  unlock wholesale tier pricing and scheduled fleet deliveries.
+                </p>
+
+                <button type="button" class="btn btn-md btn-outline" onclick="switchPage('partner')">
+                  <span>Go to Partner Onboarding</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                  </svg>
+
+                </button>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+      
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="loader.js"></script>
+
+</body>
+
+</html>

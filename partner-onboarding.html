@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner Onboarding — FoodCart™ Stores</title>
+  <script type="module" crossorigin src="./assets/js/foodcart_hd-CEc9uo5H.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/css/foodcart_hd-Cq37Pfyg.css">
+</head>
+
+<body>
+
+  <div id="header-placeholder" class="sticky-top"></div>
+
+  <main class="main">
+    
+    <!-- Hero -->
+    <header class="page-header">
+
+      <div class="page-header-inner container">
+        
+        <div class="eyebrow-pill">
+          <span class="dot"></span>
+          B2B Partner Program
+        </div>
+        
+        <h1>
+          Start scaling your margins.
+        </h1>
+
+        <p>
+          Unlock farm-to-bag wholesale pricing, scheduled bulk deliveries, 
+          and guaranteed unblended Nutragold® stock for your business.
+        </p>
+
+      </div>
+
+    </header>
+
+    <section class="page-content">
+
+      <div class="page-content-inner container">
+
+        <!-- Descriptive Content -->
+        <div class="onboarding-content common-layout">
+            
+          <!-- Descriptive Content -->       
+          <div class="intro-text">
+
+            <span class="intro-text-label">
+              The Partner Advantage
+            </span>
+
+            <h2>
+              Why Partner with Us?
+            </h2>
+                
+            <p>
+              We don't just sell you stock — we build your business. 
+              With a partner account, you get dedicated account management, 
+              exclusive volume discounts, and priority logistics.
+            </p>
+
+          </div>
+
+          <!-- Partner Qualification Strip -->
+          <div class="qual-strip">
+
+            <div class="qual-item">
+              <strong>Trade &amp; Hospitality Accounts</strong>
+              <span>Multisite hotels, superstores &amp; retailers (50+ bags/mo)</span>
+            </div>
+
+            <div class="qual-item">
+              <strong>Regional Wholesale Distributors</strong>
+              <span>Distributors &amp; bulk commodity merchants (100+ bags/mo)</span>
+            </div>
+
+            <div class="qual-item">
+              <strong>Institutional &amp; Corporate Supply</strong>
+              <span>Schools, NGOs, staff cooperatives &amp; relief procurement</span>
+            </div>
+
+          </div>
+
+          <div class="onboarding-grid">
+            
+            <!-- Left Column: Two-Phase Partner Onboarding Form -->
+            <div class="form-card card">
+
+              <div class="form-header">
+                    
+                <div class="headline-ticker">
+                  <span class="dot"></span>
+                  Partner Application
+                </div>
+                
+                <h3 class="title">
+                  Become a Partner
+                </h3>
+                
+                <p class="desc">
+                  Submit your business details for a review — we'll get back to you within 24hrs.
+                </p>
+
+              </div>
+
+              <form id="partnerForm" class="onboarding-form" onsubmit="handlePartnerSubmit(event)">
+
+                <!-- Phase 01: Business Details -->
+                <div class="form-section-title">
+                  <span>01. Business Details</span>
+                  <span>Step 1 of 2</span>
+                </div>
+
+                <div class="form-grid-2">
+
+                  <div class="field-group">
+                    <label class="field-label" for="partnerCompany">
+                      Registered Business Name <span class="field-required">*</span>
+                    </label>
+                    <input class="field-input" id="partnerCompany" type="text" required placeholder="e.g., Greenfield Foods Ltd." />
+                  </div>
+
+                  <div class="field-group">
+
+                    <label class="field-label" for="partnerType">
+
+                      Partner Category 
+                      <span class="field-required">*</span>
+
+                    </label>
+
+                    <select class="form-select" id="partnerType" required>
+                      <option value="Retail Supermarket / Grocery">Retail Supermarket / Grocery</option>
+                      <option value="Restaurant / Hotel / Catering">Restaurant / Hotel / Catering</option>
+                      <option value="Wholesale Distributor">Wholesale Distributor</option>
+                      <option value="Corporate / Institutional Buyer">Corporate / Institutional Buyer</option>
+                    </select>
+
+                  </div>
+
+                </div>
+
+                <div class="form-grid-2">
+
+                  <div class="field-group">
+
+                    <label class="field-label" for="partnerRc">
+                      CAC Registration Number <span class="field-required">*</span>
+                    </label>
+
+                    <input class="field-input" id="partnerRc" type="text" placeholder="e.g., RC 1489201" />
+
+                  </div>
+
+                  <div class="field-group">
+
+                    <label class="field-label" for="partnerVolume">
+                      Estimated Monthly Volume <span class="field-required">*</span>
+                    </label>
+
+                    <select class="field-select" id="partnerVolume" required>
+                      <option value="10 – 49 Bags (50kg)">10 – 49 Bags (50kg)</option>
+                      <option value="50 – 199 Bags (50kg)">50 – 199 Bags (50kg)</option>
+                      <option value="200 – 599 Bags (50kg)">200 – 599 Bags (50kg)</option>
+                      <option value="600+ Bags / Full Truckload">600+ Bags / Full Truckload</option>
+                    </select>
+
+                  </div>
+
+                </div>
+
+                <div class="field-group">
+
+                  <label class="field-label">
+                    Primary Staples of Interest <span class="field-required">*</span>
+                  </label>
+
+                  <div class="pill-selector-group" id="staplePills">
+
+                    <button type="button" class="choice-pill selected" onclick="toggleStaplePill(this)">
+                      Nutragold® Parboiled Rice
+                    </button>
+
+                    <button type="button" class="choice-pill selected" onclick="toggleStaplePill(this)">
+                      Nutragold® Honey Beans
+                    </button>
+
+                    <button type="button" class="choice-pill" onclick="toggleStaplePill(this)">
+                      Nutragold® White Garri
+                    </button>
+
+                  </div>
+
+                </div>
+                <div></div>
+
+                <!-- Phase 02: Logistics & Contact -->
+                <div class="form-section-title">
+                  <span>02. Logistics &amp; Contact</span>
+                  <span>Step 2 of 2</span>
+                </div>
+
+                <div class="form-grid-2">
+
+                  <div class="field-group">
+
+                    <label class="field-label" for="partnerContactName">
+                      Primary Contact Person 
+                      <span class="field-required">*</span>
+                    </label>
+                    
+                    <input class="field-input" id="partnerContactName" type="text" required placeholder="Full Name & Role" />
+
+                  </div>
+
+                  <div class="field-group">
+
+                    <label class="field-label" for="partnerPhone">
+                      Phone / WhatsApp Number 
+                      <span class="field-required">*</span>
+                    </label>
+
+                    <input class="field-input" id="partnerPhone" type="tel" required placeholder="+234 800 000 0000" />
+
+                  </div>
+
+                </div>
+
+                <div class="form-grid-2">
+
+                  <div class="field-group">
+
+                    <label class="field-label" for="partnerEmail">
+                      Business Email <span class="field-required">*</span>
+                    </label>
+
+                    <input class="field-input" id="partnerEmail" type="email" required placeholder="procurement@company.ng" />
+
+                  </div>
+
+                  <div class="field-group">
+
+                    <label class="field-label" for="partnerLocation">
+                      Delivery City &amp; State 
+                      <span class="field-required">*</span>
+                    </label>
+
+                    <input class="field-input" id="partnerLocation" type="text" required placeholder="e.g., Ikeja, Lagos State" />
+
+                  </div>
+
+                </div>                
+
+                <!--
+                <div class="field-group">
+
+                  <label class="field-label" for="partnerNotes">
+                    Delivery Schedule or Warehouse Notes <span class="field-optional">(Optional)</span>
+                  </label>
+
+                  <textarea class="field-textarea" id="partnerNotes" placeholder="Share preferred delivery days, pack sizes (10kg, 25kg, 50kg), or unloading access details..."></textarea>
+
+                </div>
+                -->
+
+                <button type="submit" class="btn btn-md btn-submit">
+                  <span>Submit Application</span>
+                  <span class="fas fa-arrow-right"></span>
+                </button>
+        
+                <div class="check-wrap">
+                  <input id="form-terms" class="auth-check" type="checkbox" checked required>
+                  <label class="auth-label"  for="form-terms">I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label>
+                </div>
+
+              </form>
+
+              <!-- Instant Confirmation State -->
+              <div class="confirmation-box" id="partnerConfirmation" role="status" aria-live="polite">
+
+                <div class="confirmation-icon">
+                  <span class="fas fa-check"></span>
+                </div>
+
+                <h3>Partner Application Received</h3>
+
+                <p id="partnerConfirmText">
+                  Thank you for applying to become a Greencart Stores trade partner. Our commercial desk will reach out within 24 business hours with wholesale tier pricing.
+                </p>
+
+                <button type="button" class="btn-secondary-sm" onclick="resetPartnerForm()">
+                  Submit Another Application
+                </button>
+
+              </div>
+
+              <div class="trust-row">
+                <span><i class="fas fa-shield-halved"></i> Secure Form</span>
+                <!-- <span><i class="fas fa-check-circle"></i> Verified by Greencart</span> -->
+                <span><i class="fas fa-ban"></i> No Spam</span>
+              </div>
+
+            </div>
+                        
+            <div class="benefits">
+
+              <!-- Card 1: Why Partner With Us -->
+              <div class="card benefit-card">
+
+                <div class="strat-header">
+
+                  <div class="icon">
+
+                    <span class="fa-solid fa-layer-group"></span>
+
+                  </div>
+
+                  <h3 class="title">
+                    Why Become a Partner
+                  </h3>
+
+                </div>
+
+                <div class="benefit-list step-list">
+
+                  <div class="benefit-item">
+
+                    <div class="benefit-check step-num" aria-hidden="true">
+                      <span class="fa-solid fa-check"></span>
+                    </div>
+
+                    <div>
+
+                      <h4>
+                        Wholesale-Tier Pricing
+                      </h4>
+
+                      <p>
+                        Prices locked at wholesale rates per order cycle — no haggling, no hidden fees. Undercut competition and keep healthy margins.
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                  <div class="benefit-item">
+
+                    <div class="benefit-check step-num" aria-hidden="true">
+                      <span class="fa-solid fa-check"></span>
+                    </div>
+
+                    <div>
+
+                      <h4>
+                        Unblended Batch Consistency
+                      </h4>
+
+                      <p>
+                        Every restock delivers identical grain cleanliness, swelling yield, and stone-free quality.
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                  <div class="benefit-item">
+
+                    <div class="benefit-check step-num" aria-hidden="true">
+                      <span class="fa-solid fa-check"></span>
+                    </div>
+
+                    <div>
+
+                      <h4>
+                        Priority Freight &amp; Dispatch
+                      </h4>
+
+                      <p>
+                        Scheduled fleet windows and dedicated routing so your business never runs out of stock during peak demand.
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                  <div class="benefit-item">
+
+                    <div class="benefit-check step-num" aria-hidden="true">
+                      <span class="fa-solid fa-check"></span>
+                    </div>
+
+                    <div>
+
+                      <h4>
+                        Dedicated Account Management
+                      </h4>
+
+                      <p>
+                        A named account manager who knows your territory, handles quotes, and resolves issues fast. You get a partner, not just a supplier.
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- Card 2: 3-Step Onboarding -->
+              <div class="card benefit-card">
+
+                <div class="strat-header">
+
+                  <div class="icon">
+                    
+                    <span class="fa-regular fa-clock"></span>
+
+                  </div>
+
+                  <h3 class="title">
+                    3-Step Onboarding
+                  </h3>
+
+                </div>
+
+                <div class="benefit-list step-list">
+
+                  <div class="benefit-item">
+
+                    <span class="step-num" aria-hidden="true">01</span>
+
+                    <div>
+                      <h4>Application &amp; Volume Review <span class="step-time">24 hrs</span></h4>
+                      <p>We review your location, monthly staple volume, and preferred pack sizes.</p>
+                    </div>
+
+                  </div>
+
+                  <div class="benefit-item">
+
+                    <span class="step-num" aria-hidden="true">02</span>
+
+                    <div>
+                      <h4>Sample Verification &amp; Rate Card</h4>
+                      <p>Receive your custom wholesale rate sheet and optional Nutragold® quality inspection samples.</p>
+                    </div>
+
+                  </div>
+
+                  <div class="benefit-item">
+
+                    <span class="step-num" aria-hidden="true">03</span>
+
+                    <div>
+                      <h4>First Dispatch &amp; Account Activation</h4>
+                      <p>Confirm your initial order and schedule recurring deliveries with your dedicated account officer.</p>
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- 
+            <div class="benefits">
+
+              <div class="benefit-row">
+
+                <div class="benefit-header">
+
+                  <div class="benefit-icon">
+                    <span class="fas fa-boxes-stacked"></span>
+                  </div>
+
+                  <h3>
+                    Unbeatable Volume Discounts
+                  </h3>
+
+                </div>
+
+                <div class="benefit-text">
+
+                  <p>
+                    When you buy by the pallets, your unit cost drops significantly. Prices are locked at wholesale-tier rates, allowing you to undercut competition and maintain healthy margins.
+                  </p>
+                  
+                  <p>
+                    Partner accounts automatically unlocks exclusive b2b rates on-screen. No haggling. No hidden fees.
+                  </p>
+
+                </div>
+                
+              </div>
+
+              <div class="benefit-row">
+
+                <div class="benefit-header">
+
+                  <div class="benefit-icon">
+                    <span class="fas fa-truck-fast"></span>
+                  </div>
+
+                  <h3>
+                    Priority Freight & Dispatch
+                  </h3>
+
+                </div>
+
+                <div class="benefit-text">
+                  
+                  <p>
+                    Time is capital. Our partners get priority freight. Your pallets are loaded and dispatched fast directly to your warehouse via our dedicated logistics network.
+                  </p>
+
+                  <p>
+                    We guarantee priority routing so your business never runs out of stock during peak demand.
+                  </p>
+
+                </div>
+
+              </div>
+
+              <div class="benefit-row">
+
+                <div class="benefit-header">
+
+                  <div class="benefit-icon">
+                    <span class="fas fa-headset"></span>                  
+                  </div>
+                  
+                  <h3>
+                    Dedicated Account Management
+                  </h3>
+
+                </div>
+
+                <div class="benefit-text">
+
+                  <p>
+                    Distributors don't sit on hold. You get a dedicated account manager who knows your territory, handles your logistics quotes, and resolves supply chain issues instantly.
+                  </p>
+                  <p>
+                    From flexible payment terms to customized invoicing, you get a partner, not just a supplier.
+                  </p>
+                </div>
+
+              </div>
+
+              <div class="benefit-row">
+
+                <div class="benefit-header">
+
+                  <div class="benefit-icon">
+                    <span class="fas fa-shield-halved"></span>                  
+                  </div>
+                  
+                  <h3>
+                    Secured Transaction Guaranteed
+                  </h3>
+
+                </div>
+
+                <div class="benefit-text">
+
+                  <p>
+                    Every order comes with verified invoicing, clear payment terms, and a dedicated account manager who handles your logistics quotes and resolves issues fast.
+                  </p>
+
+                  <p>
+                    With approved credit lines and traceable dispatch, you get a reliable partner built for high-volume trade.
+                  </p>     
+
+                </div>
+
+              </div>
+
+            </div>
+                
+            The Form 
+            <div class="form-section" id="partner-application">
+
+              <div class="form-container">
+
+                <div class="form-header">
+                  
+                  <h3 class="title">
+                    Apply for Partner Account
+                  </h3>
+                
+                  <p class="desc">
+                    Submit your business details for a review — we'll revert within 24hrs.
+                  </p>
+
+                </div>
+
+                <form class="onboarding-form" onsubmit="event.preventDefault(); alert('Thank you! Your dedicated account manager will reach out via WhatsApp/Phone within 24 hours.'); return false;">
+                  
+                  <div class="form-group">
+
+                    <span for="business-name" class="form-label">
+                      Business Name
+                      <span class="required">*</span>                                            
+                    </span>
+
+                    <input id="business-name" type="text" class="form-input" placeholder="e.g. Adeola Foods & Stores" required>
+
+                  </div>
+                  
+                  <div class="form-group">
+
+                    <span for="business-reg" class="form-label">
+                      RC/BN Number
+                      <span class="required">*</span>                                            
+                    </span>
+
+                    <input id="business-reg" type="text" class="form-input" placeholder="e.g. RC 1234567" required>
+
+                  </div>
+                                        
+                  <div class="form-group">
+
+                    <span class="form-label">
+                      Business Type
+                      <span class="required">*</span>                                            
+                    </span>
+                                            
+                    <div class="select-wrap">
+
+                      <select 
+                       id="regBusinessType"                                                    
+                       class="input-selector"                                                    
+                       name="business-type"                                                  
+                       title="type-selector"                                                  
+                       required                                                
+                      >                                                    
+                      <option value="" selected>- Select Business Type -</option>                                                    
+                      <option value="distributor">Distributor</option>                                                    
+                      <option value="exporter">Commodity Exporter</option>                                                    
+                      <option value="humanitarian">Humanitarian/Relief Agency</option>                                                    
+                      <option value="multi-hotel">Multi-site Hotel</option>                                                
+                      <option value="wholesaler">Wholesaler</option>                                                    
+                      <option value="others">Others</option>                                                
+                    </select>                                            
+                    </div> 
+
+                  </div>
+                        
+                  <div class="form-group">
+
+                    <span class="input-label" for="business-address">
+                      Address 
+                      <span class="required">*</span>
+                    </span>
+
+                    <input id="business-address" class="input-field" name="regAddress" placeholder="Line 1: House No. and Street Name" value="" required></input>
+
+                    <input id="business-address-1" class="input-field" name="regAddress_1" placeholder="Line 2: Apartment Name, Block, Suite No. or Closest Landmark (Optional)" value=""></input>
+
+                  </div>
+
+                  <div class="form-row">
+                                            
+                    <div class="input-wrap">
+                      <label class="auth-label" for="regSuburb">Suburb/Town<span class="required">*</span></label>
+                      <input type="text" id="regSuburb" class="input-field" placeholder="e.g. Ilasamaja, Ipodo" value="" required>
+                    </div>
+
+                    <div class="input-wrap">
+
+                      <span class="form-label" for="business-lga">
+                        LGA
+                        <span class="required">*</span>
+                      </span>
+                      
+                      <div class="select-wrap">   
+
+                        <select id="business-lga" class="input-selector" title="register" required>                                                    
+                          <option value="" selected>- Select Local Government Area -</option>                                                    
+                          <option value="agege">Agege</option>                                                    
+                          <option value="ajeromi-ifelodun">Ajeromi/Ifelodun</option>                                                  
+                          <option value="alimosho">Alimosho</option>                                                    
+                          <option value="apapa">Apapa</option>                                                    
+                          <option value="amuwo-odofin">Amuwo Odofin</option>                                                    
+                          <option value="badagry">Badagry</option>                                                    
+                          <option value="eti-osa">Eti-Osa (Lekki/VI)</option>                                                    
+                          <option value="epe">Epe</option>                                                    
+                          <option value="ibeju-lekki">Ibeju-Lekki</option>                                                    
+                          <option value="ifako-ijaye">Ifako-Ijaye</option>                                                    
+                          <option value="ikeja">Ikeja</option>                                                    
+                          <option value="ikorodu">Ikorodu</option>                                                    
+                          <option value="kosofe">Kosofe</option>                                                    
+                          <option value="lagos-island">Lagos Island</option>                                                    
+                          <option value="lagos-mainland">Lagos Mainland</option>                                                    
+                          <option value="mushin">Mushin</option>                                                    
+                          <option value="oshodi-isolo">Oshodi-Isolo</option>                                                    
+                          <option value="ojo">Ojo</option>                                                    
+                          <option value="somolu">Somolu</option>                                                    
+                          <option value="surulere">Surulere</option>                                                
+                        </select>    
+
+                      </div>                                                                    
+
+                    </div>
+                                    
+                  </div>                                    
+                  
+                  <div class="form-group">
+                    <label for="business-contact" class="form-label">Contact Person</label>
+                    <input id="business-contact" type="text" class="form-input" placeholder="e.g. Adeola Mukhtar" required>
+                  </div>
+
+                  <div class="form-group">
+                    <span for="business-tel" class="form-label">
+                      Phone Number
+                      <span class="required">*</span> 
+                    </span>
+                    <input type="tel" class="form-input" placeholder="e.g. 08012345678" required>
+                  </div>
+
+                  <div class="form-group">
+                    <span for="business-email" class="form-label">
+                      Email
+                      <span class="required">*</span> 
+                    </span>
+                    <input type="email" class="form-input" placeholder="orders@yourbusiness.com" required>
+                  </div>
+
+                  <button type="submit" class="btn btn-md btn-submit">
+                    Submit Application
+                    <span class="fas fa-arrow-right"></span>
+                  </button>
+        
+                  <div class="check-wrap">
+                    <input id="form-terms" class="auth-check" type="checkbox" checked required>
+                    <label class="auth-label"  for="form-term">I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label>
+                  </div>
+
+                </form>
+
+              </div>
+
+            </div>
+          -->
+            <!-- Right Column: Partner Advantages & Onboarding Timeline
+            <div class="column-stack">
+
+              <div class="card">
+
+                <div class="card-header-row">
+
+                  <h3 class="card-title">
+                    Why Partner With Us
+                  </h3>
+
+                </div>
+
+                <div class="step-list">
+
+                  <div class="step-row">
+
+                    <span class="step-num">✓</span>
+
+                    <div>
+
+                      <h4>
+                        Direct Farm-Gate Margins
+                      </h4>
+
+                      <p>
+                        Eliminate multi-tier wholesale markups with transparent volume pricing locked in per order cycle.
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                  <div class="step-row">
+                    <span class="step-num">✓</span>
+                    <div>
+                      <h4>Zero-Blend Batch Consistency</h4>
+                      <p>Every restock delivers identical grain cleanliness, swelling yield, and stone-free quality.</p>
+                    </div>
+                  </div>
+                  <div class="step-row">
+                    <span class="step-num">✓</span>
+                    <div>
+                      <h4>Scheduled Fleet Fulfillment</h4>
+                      <p>Predictable dispatch windows and dedicated account management so your shelves never run dry.</p>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+
+              <div class="card">
+
+                <div class="card-header-row">
+                  <h3 class="card-title">3-Step Onboarding Timeline</h3>
+                </div>
+
+                <div class="step-list">
+                  <div class="step-row">
+                    <span class="step-num">01</span>
+                    <div>
+                      <h4>Application &amp; Volume Review (24 hrs)</h4>
+                      <p>Our trade desk reviews your location, monthly staple volume, and preferred pack sizes.</p>
+                    </div>
+                  </div>
+                  <div class="step-row">
+                    <span class="step-num">02</span>
+                    <div>
+                      <h4>Sample Verification &amp; Rate Card</h4>
+                      <p>Receive your custom wholesale rate sheet and optional Nutragold® quality inspection samples.</p>
+                    </div>
+                  </div>
+                  <div class="step-row">
+                    <span class="step-num">03</span>
+                    <div>
+                      <h4>First Dispatch &amp; Account Activation</h4>
+                      <p>Confirm your initial order and schedule recurring deliveries with your dedicated account officer.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+    
+        -->
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="loader.js"></script>
+
+</body>
+
+</html>
